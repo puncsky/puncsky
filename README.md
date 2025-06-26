@@ -23,3 +23,5 @@ You could say hi to me at https://t.me/puncsky or email me via tian.pan at outlo
 Follow me for sys design, tech leadership, web3, and fintech:
 
 [![Twitter URL](https://img.shields.io/twitter/url/https/twitter.com/puncsky.svg?style=social&label=Follow%20Tian%20Pan)](https://twitter.com/intent/follow?region=follow_link&screen_name=tianpan_co)
+
+<a href="https://www.xiaohongshu.com/user/profile/5714a4501c07df0e0505eb00"><img src="https://img.shields.io/badge/-%E5%B0%8F%E7%BA%A2%E4%B9%A6-FF2442?style=flat-square&amp;logo=xiaohongshu&amp;logoColor=white" alt="Xiaohongshu Profile"></a>
